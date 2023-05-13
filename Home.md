@@ -19,7 +19,7 @@ Deber #2
  2. Creación de objetos (instanciación):
  Una vez que tienes una clase definida, puedes crear objetos (instancias) de esa clase utilizando la siguiente sintaxis:
 
- objeto = MiClase(parametro1, parametro2)`
+ `objeto = MiClase(parametro1, parametro2)`
 
  En el ejemplo anterior, se crea un objeto llamado objeto utilizando la clase MiClase y se pasan los valores parametro1 y parametro2 al constructor.
 
